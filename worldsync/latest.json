@@ -1,6 +1,6 @@
 {
-  "version": "2.2.4",
-  "url": "https://github.com/K1tsune12/K1tsune12.github.io/releases/download/v2.2.4/WorldSync.exe",
-  "sha256": "6ec3a34c69acb68897cebd14fc78d24ee19a0069a1e341b7595e5aa2d2ef37ae",
-  "notes": "Atualizar e reiniciar direto pelo app."
+  "version": "2.2.5",
+  "url": "https://github.com/K1tsune12/K1tsune12.github.io/releases/download/v2.2.5/WorldSync.exe",
+  "sha256": "c9682618220dcf1fca8721d0a420b9dc1032f4a284f508805dc99ae887c5342f",
+  "notes": "Aviso de save novo ao abrir, botão Baixar agora, painel de emojis e melhorias na interface."
 }
