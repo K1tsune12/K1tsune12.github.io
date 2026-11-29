@@ -1,6 +1,6 @@
 {
-  "version": "2.2.2",
-  "url": "https://github.com/K1tsune12/K1tsune12.github.io/releases/download/v2.2.2/WorldSync.exe",
-  "sha256": "e5c077fdb9e008fc922e2aff6b8595516937425bd0e8da665d002fe65189f5c8",
-  "notes": "O aviso de atualização aparece sempre ao abrir; cancelar a vez e os avisos de jogo funcionam na pasta de outra pessoa."
+  "version": "2.2.4",
+  "url": "https://github.com/K1tsune12/K1tsune12.github.io/releases/download/v2.2.4/WorldSync.exe",
+  "sha256": "6ec3a34c69acb68897cebd14fc78d24ee19a0069a1e341b7595e5aa2d2ef37ae",
+  "notes": "Atualizar e reiniciar direto pelo app."
 }
