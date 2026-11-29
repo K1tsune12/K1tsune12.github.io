@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WorldSync Privacy Policy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+  </nav>
+
+  <h1>Privacy Policy</h1>
+  <p class="sub">WorldSync desktop app · Last updated: 29 November 2026</p>
+
+  <h2>Summary</h2>
+  <p>WorldSync runs entirely on your PC. It has no servers, no analytics, no
+  crash reporting and no advertising. Your data only moves between your PC,
+  your friends' PCs and Google Drive.</p>
+
+  <h2>Google user data we access</h2>
+  <p>If you choose the built-in Google Drive option and sign in with Google,
+  WorldSync requests the Google Drive scope
+  (<code>https://www.googleapis.com/auth/drive</code>) and uses it only to:</p>
+  <ul>
+    <li>create a <code>WorldSync</code> folder and one folder per game world in your Drive;</li>
+    <li>upload, download, update and move to the trash the game save files and
+      small status files (such as who is playing) inside those world folders;</li>
+    <li>read world folders that a friend shared with you through a WorldSync invite;</li>
+    <li>share a world folder with a Google account whose address you type in
+      the app (Google then emails that person);</li>
+    <li>read your Google account email address, to show which account is connected.</li>
+  </ul>
+  <p>The broad Drive scope is needed because friends must be able to read save
+  files that other players uploaded to the shared folder. WorldSync does not
+  read, search, change or delete anything outside the world folders.</p>
+
+  <h2>Where your data is stored</h2>
+  <ul>
+    <li><strong>Your password is never seen or stored.</strong> You sign in on Google's own page in your browser.</li>
+    <li>The sign-in token Google returns is stored only on your PC
+      (<code>%APPDATA%\WorldSync\google_token.bin</code>), encrypted with Windows
+      DPAPI so it only works for your Windows user on that PC.</li>
+    <li>A local copy of each world folder is kept on your PC so the game can use it.</li>
+    <li>Nothing is sent to the developer or to any third party. The app only
+      contacts Google (sign-in and the Google Drive API) and, only if you set it
+      up yourself, a webhook URL you enter (e.g. Discord) or the local Discord app.</li>
+  </ul>
+
+  <h2>Sharing</h2>
+  <p>We do not sell, rent or transfer Google user data to anyone. Save files are
+  shared only with the people you invite, using Google Drive's own sharing.</p>
+
+  <h2>Limited Use</h2>
+  <p>WorldSync's use and transfer of information received from Google APIs to
+  any other app will adhere to the
+  <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+  including the Limited Use requirements.</p>
+
+  <h2>Removing access and deleting data</h2>
+  <ul>
+    <li>In WorldSync, <em>Settings → Google Drive → Sign out</em> revokes the token at Google and deletes it from your PC.</li>
+    <li>You can also revoke access any time at
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    <li>World folders stay in your Google Drive until you delete them there.
+      Uninstalling WorldSync and deleting <code>%APPDATA%\WorldSync</code> removes everything it stored on your PC.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>WorldSync is not directed at children under 13.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new date.</p>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:foxmoddev@gmail.com">foxmoddev@gmail.com</a></p>
+
+  <div class="card pt">
+    <strong>Resumo em português:</strong> o WorldSync roda só no seu PC, não tem
+    servidor nem coleta de dados. Com o Google Drive embutido, ele acessa o
+    Drive apenas para criar, ler, gravar e compartilhar as pastas dos mundos
+    (<code>WorldSync/…</code>). Sua senha nunca é vista; o token fica
+    criptografado no seu PC e pode ser revogado a qualquer momento. Nada é
+    vendido nem enviado a terceiros.
+  </div>
+</main>
+</body>
+</html>
