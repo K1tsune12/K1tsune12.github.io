@@ -1,6 +1,6 @@
 {
-  "version": "2.2.1",
-  "url": "https://github.com/K1tsune12/K1tsune12.github.io/releases/download/v2.2.1/WorldSync.exe",
-  "sha256": "16e89c2f1a751417c6f1abc3c19572057477b4825a91d6737d38c4610d4f5117",
-  "notes": "Aviso de atualização, status colorido e notificações sem corte."
+  "version": "2.2.2",
+  "url": "https://github.com/K1tsune12/K1tsune12.github.io/releases/download/v2.2.2/WorldSync.exe",
+  "sha256": "e5c077fdb9e008fc922e2aff6b8595516937425bd0e8da665d002fe65189f5c8",
+  "notes": "O aviso de atualização aparece sempre ao abrir; cancelar a vez e os avisos de jogo funcionam na pasta de outra pessoa."
 }
